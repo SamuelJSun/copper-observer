@@ -69,11 +69,145 @@ body{padding:0 0 8px}.paper{border:0;padding-inline:clamp(13px,4.4vw,25px)}.pape
 .reverseSheet{position:absolute;inset:0;backface-visibility:hidden;transform:rotateX(180deg);background:linear-gradient(#fffcf5,#fdfbf5 86%,#e6e4db);box-shadow:0 0 24px #16130840;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;border:1px solid var(--hair)}
 .reverseSheet strong{font-size:32px;letter-spacing:.16em}.reverseSheet span{letter-spacing:.06em;font:14px Georgia}
 @media(max-width:480px){.lead h2 wbr{display:block}.lead h2 button{max-width:100%;text-wrap:balance}.dateline{gap:7px}.tools{gap:7px}.dateline time{font-size:12px}.mtabs button{font-size:14px}}
+</style><link rel="alternate" type="application/rss+xml" title="The Copper Observer · 简体中文" href="../../feed.xml"><link rel="alternate" hreflang="zh-CN" href="index.html"><link rel="alternate" hreflang="zh-Hant" href="tw.html"><link rel="alternate" hreflang="en" href="en.html"><link rel="alternate" hreflang="es" href="es.html"><style>/* The Copper Observer · reader controls */
+:root{--red:#b31c22;--warm:#fffef9}
+#frame .languages{display:inline-block;position:relative;z-index:12;flex:none;text-align:left;line-height:1.3}
+#frame .lan-key{display:inline-flex;font:700 15px Georgia,"Noto Serif CJK SC",serif;gap:5px;align-items:center;justify-content:center;color:var(--ink);height:32px;border:1px solid #26221e;padding:0 9px;background:#fffef9;cursor:pointer;border-radius:2px;white-space:nowrap}
+.lan-key i{font:400 20px/1 Georgia;color:var(--red)}
+#frame .lan-key:after{content:"";width:0;height:0;border:4px solid transparent;border-bottom:0;border-top-color:currentColor;margin-left:2px}
+#frame .lan-key[aria-expanded=true],#frame .lan-key:hover{color:var(--red);border-color:var(--red)}
+#frame .langs{position:absolute;top:calc(100% + 5px);right:0;padding:4px 13px;width:164px;background:var(--warm);border:1px solid var(--ink);box-shadow:2px 4px 10px #15070021;max-height:80vh;overflow:auto}
+#frame .langs a{display:flex;align-items:center;justify-content:space-between;text-decoration:none;padding:11px 2px;border-bottom:1px solid var(--hair);font:500 15px var(--ui)}
+#frame .langs a[aria-current=true]{color:var(--red);font-weight:700}
+#frame .langs a[aria-current=true]:after{content:"✓"}
+#frame .langs a:last-child{border-bottom:none}
+#frame .banner .dateline .deadline{font-size:12px;line-height:1.6;opacity:.91}
+#frame .press-keys{display:grid;grid-template-columns:1fr 1fr;gap:6px;width:100%;max-width:267px;justify-self:end}
+#frame .press-pair{text-align:center;min-width:0}
+#frame button.key{display:flex;flex-direction:column;align-items:center;justify-content:center;border:1.6px solid var(--red);background:#fff;color:var(--red);min-height:45px;width:100%;font:700 14px/1.28 var(--ui);border-radius:3px;padding:4px;box-shadow:0 2px 0 #8b1317;cursor:pointer;touch-action:manipulation}
+#frame .key small{font:600 11px/1.25 var(--ui);letter-spacing:.01em}
+#frame #subkey{background:var(--red);color:white}
+#frame button.key:active{box-shadow:none;transform:translateY(2px)}
+#frame button.key:hover{filter:brightness(.94)}
+#frame .press-pair output{display:block;margin-top:6px;font:700 clamp(17px,1.6vw,23px)/1.05 Georgia,serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#frame .press-pair .scope{display:block;margin-top:3px;color:#595752;font:12px/1.15 var(--ui)}
+#frame .rrbox{border-top:1px solid var(--hair);padding:16px clamp(10px,2vw,24px);background:#f5f1e6;font:15px/1.55 var(--ui);position:relative}
+#frame .rrbox h3{font:700 22px/1.3 var(--ser);margin:0 38px 8px 0}
+#frame .rrbox .rssform{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:9px 0}
+#frame .rrbox input{min-width:140px;flex:1 1 275px;padding:9px;border:1px solid #86837c;background:#fffef9;color:#222;font:14px var(--ui)}
+#frame .rrbox #rssClose{position:absolute;right:7px;top:5px;height:38px;width:38px;font-size:24px}
+#frame .rrbox #rssCopy{background:var(--ink);color:white;padding:7px 15px}
+#frame .rrbox a{color:var(--red)}
+#frame .rrbox output{font-weight:600}
+#frame .rrbox .smalltype{font-size:13px;color:#5e5047}
+#frame .facts{border-block:3px double var(--ink);padding:13px 0 15px;margin:0 0 20px;break-inside:avoid}
+#frame .factBrand{display:flex;align-items:center;gap:11px;margin-bottom:12px}
+#frame .factBrand .cu{flex:none;position:relative;height:46px;width:46px;padding:13px 3px 3px;text-align:center;font:700 26px/1 Georgia;color:#fffdf5;background:#953d1e}
+#frame .cu small{position:absolute;top:3px;left:4px;font:600 10px/1 var(--ui)}
+#frame .factBrand h3{font:800 22px/1.22 var(--ser);margin:0}
+#frame .factBrand em{display:block;font:600 12px/1.35 var(--ui);color:var(--rust);letter-spacing:.13em;margin-top:2px}
+#frame .factTabs{display:flex;border-block:1px solid var(--ink)}
+#frame .factTabs button{flex:1;font:600 14px var(--ui);padding:8px 4px;border-inline-end:1px solid var(--hair)}
+#frame .factTabs button:last-child{border:0}
+#frame .factTabs [aria-pressed=true]{background:var(--ink);color:#fff}
+#frame .factText h4{font:700 calc(1.24rem * var(--scale,1))/1.4 var(--ser);margin:13px 0 7px;text-wrap:pretty}
+#frame .factText p{font:calc(1.04rem * var(--scale,1))/1.7 var(--ser);margin:0 0 8px}
+#frame .factText a{display:inline-block;color:var(--rust);font:13px/1.55 var(--ui);margin-right:8px}
+#frame .endnote{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;margin:0 auto;padding:12px 0 15px;font:14px/1.6 var(--ui);color:var(--rust)}
+#frame .endnote details{width:100%;text-align:center}
+#frame .endnote summary{display:inline-block;border:0;padding:0;font:14px/1.5 var(--ui);cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+#frame .endnote p{max-width:670px;margin:8px auto;color:var(--dim);text-align:left}
+#frame .pilotExtras{border-bottom:1px solid var(--hair);display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0}
+#frame .pilotExtras .languages .langs{left:0;right:auto}
+#frame.folded .press-keys,#frame.folded .rrbox,#frame.folded .endnote,#frame.folded .pilotExtras{display:none}
+#frame.folded .banner .deadline{display:none!important}
+#frame .utility{position:relative;z-index:8}
+#frame .utility>div{flex-wrap:wrap}
+#frame .utility>div:last-child{flex-wrap:nowrap}
+#frame .utility>div:last-child button{white-space:nowrap}
+html[lang=es] .banner time{font-size:14px}
+html[lang=es] .home span{letter-spacing:.08em;font-size:18px;padding:0}
+html[lang=es] .prose p,html[lang=es] .intro{font-size:calc(1.21rem * var(--scale,1));line-height:1.62;text-align:left}
+html[lang=es] .prose p.note,html[lang=es] #mathline{font:15px/1.6 var(--ui)}
+html[lang=es] .kicker{letter-spacing:.02em}
+html[lang=es] .page h2{line-height:1.14}
+html[lang=es] nav .sections{gap:15px}
+html[lang=es] nav .sections button{font-size:15px}
+html[lang=es] .answer b{font-size:clamp(21px,2.5vw,32px)}
+html[lang=es] .truck output{float:none;display:block}
+html[lang=es] .mtabs{gap:14px}
+html[lang=es] .mtabs button{font-size:15px}
+html[lang=es] .stat b{font-size:clamp(36px,3vw,48px);overflow-wrap:anywhere}
+html[lang=zh-Hant] {--ser:Georgia,"Noto Serif CJK TC","Songti TC","PMingLiU",serif;--ui:Arial,"Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif}
+@media(min-width:741px) and (max-width:1020px){
+#frame:not(.pilot) .banner{grid-template-columns:1fr 45% 1fr}
+#frame .key{font-size:12px!important}#frame .key small{font-size:10px}
+#frame .press-pair .scope{font-size:11px}
+#frame .banner time{font-size:13px}
+html[lang=es] .home span{font-size:15px}
+}
+@media(max-width:850px){html[lang=es] nav .sections{gap:8px}html[lang=es] nav .sections button{font-size:14px}}
+@media(max-width:740px){
+#frame:not(.pilot) .banner{grid-template-columns:minmax(0,1fr) minmax(175px,52%);gap:9px 4px}
+#frame .press-keys{max-width:220px;gap:5px}
+#frame .press-keys button.key{font-size:13px;padding:3px 2px;min-height:40px;line-height:1.12}
+#frame .key small{font-size:10px}
+#frame .press-pair .scope{font-size:10.5px}
+#frame .press-pair output{font-size:18px;margin-top:5px}
+#frame .banner .dateline .deadline{white-space:normal;font-size:11px}
+#frame .banner .dateline time{font-size:13px}
+#frame .utility>div{gap:4px 10px}
+#frame .utility>div:first-child{padding-right:6px}
+#frame .utility>div:first-child a{white-space:nowrap}
+#frame .utility>div:last-child{gap:11px}
+#frame .utility .lan-key{font-size:14px;padding:0 6px;gap:3px}
+#frame .langs{right:0}
+#frame .facts{margin:14px auto 23px}
+#frame .factText p{font-size:calc(1.09rem * var(--scale,1))}
+html[lang=es] .prose p,html[lang=es] .intro{font-size:calc(1.12rem * var(--scale,1))}
+html[lang=es] nav .sections{gap:0 1px}
+html[lang=es] nav .sections button{font:700 14px Georgia,serif}
+html[lang=es] .mtabs{gap:8px}html[lang=es] .mtabs button{font-size:13px}
+html[lang=es] .kicker{gap:5px}
+html[lang=es] .answer b{font-size:18px!important}
+#frame .dateline{white-space:normal}
+#frame .utility .langs a{font-size:15px}
+}
+@media(max-width:430px){
+#frame .utility>div:first-child{display:grid;justify-items:start;gap:0}
+#frame .banner .dateline{font-size:11.5px;line-height:1.48}
+#frame .utility>div:last-child{gap:9px}
+#frame .press-keys button.key{font-size:12px}
+#frame .pilotExtras .press-keys{max-width:185px}
+html[lang=es] nav .sections button{font-size:13px!important;white-space:normal;overflow-wrap:normal}
+html[lang=es] .mtabs{gap:6px}html[lang=es] .mtabs button{font-size:12px}
+html[lang=es] .banner .dateline time{font-size:12px!important}
+html[lang=es] .home span{font-size:15px}
+}
+@media print{
+#frame .languages,#frame .press-keys,#frame .rrbox,#frame .endnote,#frame .factTabs,#frame .pilotExtras{display:none!important}
+#frame .factText[hidden]{display:block!important}
+}
+
+#frame .mobileKnow{display:none}
+@media(max-width:740px){
+ #frame .mobileKnow{display:flex;width:100%;justify-content:space-between;align-items:center;gap:8px;font:600 14px/1.5 var(--ui);padding:9px 0;color:var(--rust);border-block:1px solid var(--hair);margin:0 0 11px;text-align:left}
+ #frame .mobileKnow span:last-child{font:italic 13px Georgia;letter-spacing:.06em}
+ #frame .factBrand h3{font-size:21px}
+ html[lang=es] #frame .utility>div:first-child a{white-space:normal}
+ html[lang=es] #frame nav .sections button{white-space:normal}
+}
+@media(max-width:380px){
+ html[lang=es] #frame nav .sections button{font-size:12px!important}
+ html[lang=es] .truck .answer b{font-size:16px!important}
+ #frame .press-pair .scope{font-size:10px}
+}
+@media print{#frame .mobileKnow{display:none!important}}
 </style></head>
 <body>
-<div id="frame">
+<div id="frame" class="pilot">
 <div class="paper" id="paper">
-<header>
+<header><div class="pilotExtras"><div class="languages"><button class="lan-key" aria-label="Lan\语 · 切换语言" aria-expanded="false" aria-controls="editions">Lan<i aria-hidden="true">\</i>语</button><div id="editions" class="langs" hidden><a href="index.html" lang="zh-CN" hreflang="zh-CN" aria-current="true">简体中文</a><a href="tw.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="en.html" lang="en" hreflang="en">English</a><a href="es.html" lang="es" hreflang="es">Español</a></div></div><div class="press-keys"><div class="press-pair"><button class="key" id="subkey" aria-controls="rssSheet" aria-expanded="false"><span>免费订阅</span><small>Subscribe free</small></button><output id="num-subscribe" for="subkey">…</output><span class="scope" id="scope-subscribe" data-global="订阅点击" data-sending="同步中" data-wait="读取中" data-local="本机 · 订阅点击">订阅点击</span></div><div class="press-pair"><button class="key" id="readkey"><span>总阅读数</span><small>Total reads</small></button><output id="num-read" for="readkey">…</output><span class="scope" id="scope-read" data-global="读过 +1" data-sending="同步中" data-wait="读取中" data-local="本机 · 读过 +1">读过 +1</span></div></div></div><div id="rssSheet" class="rrbox" hidden><button id="rssClose" aria-label="关闭">×</button><h3>免费订阅 · RSS</h3><p>复制地址，在 RSS 阅读器里选择“添加订阅”，粘贴并确认。以后出新报，阅读器会收进来。</p><div class="rssform"><input id="rssAddr" readonly aria-label="RSS" value="https://samueljsun.github.io/copper-observer/feed.xml"><button id="rssCopy" data-done="地址已复制" data-fail="请手动复制">复制地址</button><a href="../../feed.xml" target="_blank" rel="noopener">打开 RSS</a><output id="rssResponse"></output></div><p class="smalltype">每次点击都计数。订阅须在阅读器里确认。</p></div>
 <div class="banner">
 <div class="dateline"><time datetime="2026-12-28">2026 年 12 月 28 日</time><div>星期一 · 试刊号</div></div>
 <h1><button class="home" aria-label="铜业观察，返回头版" data-p="0"><svg viewBox="-6 -742 8941 976" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Copper Observer"><g transform="scale(1 -1)" fill="currentColor"><path transform="translate(-30)" d="M798 659V691C766 664 718 641 672 641C621 641 571 648 522 655C461 666 374 680 337 680C247 680 166 643 103 590C61 553 30 506 30 455C30 417 56 384 88 359L171 427L169 437C132 458 97 487 97 526C97 540 102 556 115 567C134 583 169 586 196 586C229 586 345 563 420 549C362 500 318 441 286 378C291 362 300 347 311 333C327 313 345 294 364 276C394 248 436 206 436 182C436 160 425 142 407 127C378 134 346 135 316 135C244 100 182 54 125 3L137 -15C166 7 189 24 225 37C239 42 258 42 276 42C314 42 360 24 399 8C446 -12 496 -30 549 -30C613 12 675 57 730 107L719 131C695 115 671 99 643 88C626 80 607 74 588 74C550 74 481 101 433 120C480 156 549 212 549 247C549 276 501 321 467 353C449 370 432 390 417 409C406 422 398 442 398 458C398 494 414 515 446 543C487 536 543 528 585 528C617 528 648 532 677 541Z"/><path transform="translate(696)" d="M507 271 504 410C455 428 407 448 362 471C317 439 269 405 218 377L220 507C220 559 231 612 276 649C287 658 298 665 310 672L292 687C244 662 188 628 137 597L113 673L94 664C101 587 104 509 104 432C104 308 97 185 88 62C114 35 137 6 156 -24C192 6 230 36 272 60C252 82 234 104 218 128C214 162 213 196 213 230C213 269 215 308 218 347L272 379C308 372 350 354 382 337C388 263 394 189 394 115C394 27 385 -27 376 -60C369 -84 359 -111 341 -128C318 -150 290 -174 268 -189L292 -203C368 -148 435 -88 484 -31C497 28 501 89 504 150Z"/><path transform="translate(1141)" d="M429 362C377 395 331 433 286 471L94 370C85 312 80 253 80 194C80 158 82 122 85 86C129 45 176 6 229 -28C297 10 362 51 426 92L417 108C382 91 338 73 307 68C259 98 232 116 206 136C194 143 188 181 188 181C269 240 368 311 429 362ZM324 316C282 281 231 245 186 214C186 285 192 330 207 399C222 387 285 340 324 316Z"/><path transform="translate(1717)" d="M729 553V578C718 575 700 572 692 572C681 572 670 572 662 579C631 605 620 641 612 677C511 661 420 620 338 568L313 593C242 562 139 501 118 485C89 429 71 368 71 306C71 212 107 118 186 50C259 -11 363 -32 465 -32C494 -32 522 -28 550 -22L716 81L712 108L596 54C579 46 555 45 534 45C446 45 363 78 300 131C226 194 199 283 199 371C199 403 202 435 213 465C222 489 234 512 255 529C272 544 295 553 319 555C316 549 315 542 315 533C315 506 326 468 335 435C344 404 351 373 351 341C351 315 335 292 314 274C296 259 276 244 251 237L271 223C310 236 349 250 386 266C410 278 434 289 454 306C481 329 487 363 487 395C487 420 479 453 468 481C458 506 447 538 447 555C447 571 453 589 466 601C472 606 480 609 489 611C503 587 520 562 538 540C545 531 556 524 566 518C573 514 581 513 589 513C624 513 702 542 729 553Z"/><path transform="translate(2355)" d="M515 337 514 410C451 426 390 449 336 482C269 440 200 400 129 362C115 283 107 204 107 124C107 104 107 85 108 65C153 28 202 -4 254 -34C337 0 417 41 490 89C503 132 508 177 511 221C514 260 515 298 515 337ZM405 272C405 199 396 126 377 55C322 69 274 98 232 131C228 167 225 203 225 238C225 318 241 372 256 397C302 378 350 361 401 354C403 327 405 299 405 272Z"/><path transform="translate(2888)" d="M519 310C519 338 516 399 511 425L376 482L233 386V428C216 441 201 456 189 473C181 484 174 496 174 510C174 525 183 539 193 552L173 558C133 520 95 481 65 437C72 410 94 380 117 359V97C81 85 34 41 -2 8L10 -9C40 14 77 32 118 32L112 -202L129 -208L242 -161C237 -100 233 -39 233 22C272 17 308 3 337 -19C384 19 434 55 489 84C512 167 519 225 519 310ZM404 202C404 157 401 119 390 77C342 105 287 122 233 130V356L283 391C318 381 361 363 394 349C400 302 404 252 404 202Z"/><path transform="translate(3427)" d="M519 310C519 338 516 399 511 425L376 482L233 386V428C216 441 201 456 189 473C181 484 174 496 174 510C174 525 183 539 193 552L173 558C133 520 95 481 65 437C72 410 94 380 117 359V97C81 85 34 41 -2 8L10 -9C40 14 77 32 118 32L112 -202L129 -208L242 -161C237 -100 233 -39 233 22C272 17 308 3 337 -19C384 19 434 55 489 84C512 167 519 225 519 310ZM404 202C404 157 401 119 390 77C342 105 287 122 233 130V356L283 391C318 381 361 363 394 349C400 302 404 252 404 202Z"/><path transform="translate(3884)" d="M429 362C377 395 331 433 286 471L94 370C85 312 80 253 80 194C80 158 82 122 85 86C129 45 176 6 229 -28C297 10 362 51 426 92L417 108C382 91 338 73 307 68C259 98 232 116 206 136C194 143 188 181 188 181C269 240 368 311 429 362ZM324 316C282 281 231 245 186 214C186 285 192 330 207 399C222 387 285 340 324 316Z"/><path transform="translate(4317)" d="M453 394V407C442 403 426 398 417 398C409 398 401 400 395 405C375 422 359 448 343 471L236 380V411L151 473L12 382L23 368L67 380C85 369 99 355 114 340C117 296 118 266 118 222C118 187 117 119 105 76C149 44 192 11 230 -26L403 80L402 101L313 70L251 118C243 126 236 136 235 147L233 236C233 286 235 341 237 359C241 363 250 370 255 373L301 334C316 322 324 316 339 316C345 316 348 318 351 320C387 343 425 368 453 394Z"/><path transform="translate(4977)" d="M881 378C881 422 876 466 861 508C849 540 833 571 804 595C774 621 735 636 695 648C642 662 586 669 530 672C496 674 439 676 427 679C417 681 407 687 407 696C407 707 412 717 418 726H393C383 713 349 681 331 668C300 643 296 632 296 608C296 598 314 572 360 572C374 572 389 572 404 573C425 575 447 576 472 576C520 576 548 573 594 563C626 556 658 547 682 527C708 505 723 476 734 446C747 408 752 367 752 327C752 277 747 226 732 177C720 142 704 101 672 76C653 62 628 47 602 47C537 47 504 57 455 74C399 93 340 110 282 124C253 131 234 133 212 133C244 154 277 186 300 216C314 235 321 254 321 276C321 286 316 300 311 309C292 343 276 370 252 402C230 433 205 484 205 500C205 535 235 559 261 577L247 591C174 551 97 478 97 434C98 404 122 362 148 330C169 304 186 280 200 254C209 236 217 218 217 199C217 181 210 164 195 152C170 131 135 122 100 114L11 4L32 -18C62 11 101 36 148 36C183 36 232 21 273 8C334 -11 396 -29 460 -29C515 -29 567 -10 615 13C683 46 743 83 800 134C852 208 881 292 881 378Z"/><path transform="translate(5788)" d="M504 314C504 347 503 381 501 414C454 433 397 457 362 474L220 384L211 388V495C211 521 212 547 220 573C225 590 234 607 247 620C269 642 287 659 314 678L298 691C244 667 185 630 131 596L106 674L86 666C96 582 99 496 99 411C99 298 99 183 86 71C124 33 168 0 214 -32C310 2 398 48 485 96C499 168 504 241 504 314ZM386 252C386 229 385 205 382 180C378 137 369 94 349 54C327 57 307 66 288 77C261 92 235 114 214 132L213 348C230 361 263 380 285 384C315 376 340 367 380 347C384 315 386 284 386 252Z"/><path transform="translate(6332)" d="M482 442 471 461C447 445 411 428 387 428C367 428 347 432 330 442L264 480L77 377V238C77 231 78 224 82 218C94 200 108 180 123 167L218 214C232 220 246 225 262 225C286 225 304 210 319 195C322 167 324 139 324 112C324 88 323 61 319 38C270 76 193 131 154 131C136 131 119 129 102 125L-24 26L-13 10C12 26 41 41 73 41C99 41 122 32 144 21C175 6 202 -14 227 -35C289 -4 356 21 423 44C437 83 442 124 442 165C442 199 438 233 433 266C414 280 393 292 371 302C320 279 267 256 216 239C197 269 188 306 188 339C188 362 192 385 197 408C223 390 250 373 279 359C298 351 321 342 339 342Z"/><path transform="translate(6750)" d="M429 362C377 395 331 433 286 471L94 370C85 312 80 253 80 194C80 158 82 122 85 86C129 45 176 6 229 -28C297 10 362 51 426 92L417 108C382 91 338 73 307 68C259 98 232 116 206 136C194 143 188 181 188 181C269 240 368 311 429 362ZM324 316C282 281 231 245 186 214C186 285 192 330 207 399C222 387 285 340 324 316Z"/><path transform="translate(7183)" d="M453 394V407C442 403 426 398 417 398C409 398 401 400 395 405C375 422 359 448 343 471L236 380V411L151 473L12 382L23 368L67 380C85 369 99 355 114 340C117 296 118 266 118 222C118 187 117 119 105 76C149 44 192 11 230 -26L403 80L402 101L313 70L251 118C243 126 236 136 235 147L233 236C233 286 235 341 237 359C241 363 250 370 255 373L301 334C316 322 324 316 339 316C345 316 348 318 351 320C387 343 425 368 453 394Z"/><path transform="translate(7596)" d="M507 316C507 349 506 382 504 415L365 476L219 387L221 416C195 442 159 479 159 500C159 515 166 530 177 542L157 546C115 509 56 456 56 422C56 402 79 376 98 355C101 308 104 258 104 212C104 163 104 103 95 66C140 39 181 8 216 -28L469 80C491 120 497 164 502 208C506 244 507 280 507 316ZM389 263C389 196 382 131 360 67C357 58 346 56 343 56C339 56 332 58 329 59C295 76 260 95 237 114C230 120 224 126 221 133C219 138 219 146 219 152V361C237 373 264 389 288 389C299 389 355 365 386 349C388 320 389 291 389 263Z"/><path transform="translate(8039)" d="M429 362C377 395 331 433 286 471L94 370C85 312 80 253 80 194C80 158 82 122 85 86C129 45 176 6 229 -28C297 10 362 51 426 92L417 108C382 91 338 73 307 68C259 98 232 116 206 136C194 143 188 181 188 181C269 240 368 311 429 362ZM324 316C282 281 231 245 186 214C186 285 192 330 207 399C222 387 285 340 324 316Z"/><path transform="translate(8472)" d="M453 394V407C442 403 426 398 417 398C409 398 401 400 395 405C375 422 359 448 343 471L236 380V411L151 473L12 382L23 368L67 380C85 369 99 355 114 340C117 296 118 266 118 222C118 187 117 119 105 76C149 44 192 11 230 -26L403 80L402 101L313 70L251 118C243 126 236 136 235 147L233 236C233 286 235 341 237 359C241 363 250 370 255 373L301 334C316 322 324 316 339 316C345 316 348 318 351 320C387 343 425 368 453 394Z"/></g></svg><span>铜业观察</span></button></h1>
@@ -178,7 +312,7 @@ body{padding:0 0 8px}.paper{border:0;padding-inline:clamp(13px,4.4vw,25px)}.pape
 </section>
 </main>
 <div class="tucked" hidden><div class="brief"><img src="pipes.png" alt="留给意外的管道"><div><div class="kicker">铜业观察 / 试刊号</div><h2>一根管道就够用，为什么整座铜矿还得停？</h2><button id="unfold">展开报纸</button></div></div></div>
-<footer><span>铜业观察 · 2026.12.28</span><div class="pagers"><button data-step="-1">上一版</button><span class="page-id">A1 / 4</span><button data-step="1">下一版</button></div><span>2026.12.28</span></footer>
+<footer><span>铜业观察 · 2026.12.28</span><div class="pagers"><button data-step="-1">上一版</button><span class="page-id">A1 / 4</span><button data-step="1">下一版</button></div><span>2026.12.28</span></footer><div class="endnote"><a href="../../support.html">支持办报</a><a href="../../feed.xml">RSS</a><details><summary>关于计数</summary><p>两键分别累计订阅入口点击和读者主动按下的“读过”次数。每按一次记一次，四种语言和各期共用。数字不代表订阅人数或独立读者。联网版通过公开的 Count API 计数，数字可被外部改动。标有“本机”时只显示当前浏览器的记录。</p></details></div>
 </div>
 
 </div><div class="sr" role="status" id="alert"></div>
@@ -420,4 +554,117 @@ $('#reset').onclick=()=>setFlow(637);$('#heavy').onclick=()=>setFlow(1000);
 calc();hashNav();
 })();
 </script>
-</body></html>
+<script src="../../clicks.js"></script><script>(()=>{
+'use strict';
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+const pref='copper-observer.lang.v4';
+const saved=(k,d)=>{try{return localStorage.getItem(k)||d}catch{return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,String(v))}catch{}};
+const panel=$('.languages'),btn=$('.lan-key'),links=all('.langs a');
+if(panel&&btn){
+ const menu=$('.langs');
+ const close=()=>{menu.hidden=true;btn.setAttribute('aria-expanded','false')};
+ const refresh=()=>{if(!document.querySelector('section.page'))return;const s=document.querySelector('section.page:not([hidden])');links.forEach(a=>a.hash=s?s.id:(/^#a\d$/.test(location.hash)?location.hash:'a1'))};
+ btn.onclick=()=>{refresh();if(!menu.hidden){close();return}menu.hidden=false;btn.setAttribute('aria-expanded','true')};
+ for(const a of links)a.addEventListener('click',()=>{save(pref,a.hreflang);close()});
+ document.addEventListener('click',e=>{if(!panel.contains(e.target))close()});
+ panel.addEventListener('focusout',e=>{if(e.relatedTarget&&!panel.contains(e.relatedTarget))close()});
+ panel.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){close();btn.focus()}
+ if(['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();e.stopPropagation();if(menu.hidden)btn.click();
+ let i=links.indexOf(document.activeElement),d=e.key==='ArrowUp'?-1:1;links[(i<0?(d<0?links.length-1:0):(i+d+links.length)%links.length)].focus()}
+ });
+ if(location.pathname.endsWith('/copper-observer/')&&!location.search){
+ const stored=links.find(a=>a.hreflang===saved(pref,'zh-CN'));
+ if(stored&&stored.hreflang!==document.documentElement.lang){stored.hash=location.hash;location.replace(stored.href);return}
+ }
+}
+for(const jump of all('.mobileKnow'))jump.onclick=()=>{const box=$('#know');box.scrollIntoView({block:'start'});box.querySelector('[aria-pressed=true]').focus({preventScroll:true})};
+for(const box of all('.facts')){
+ const tabs=[...box.querySelectorAll('[data-fact]')],leaves=[...box.querySelectorAll('.factText')];
+ function show(i){leaves.forEach((v,j)=>v.hidden=i!==j);tabs.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))}
+ tabs.forEach((b,i)=>b.onclick=()=>show(i));
+ box.addEventListener('keydown',e=>{
+ if(!e.target.matches('[data-fact]')||!['ArrowLeft','ArrowRight'].includes(e.key))return;
+ e.preventDefault();e.stopPropagation();
+ const i=(tabs.indexOf(e.target)+(e.key==='ArrowLeft'?-1:1)+tabs.length)%tabs.length;show(i);tabs[i].focus()
+ });
+}
+const group=$('.press-keys');
+if(!group)return;
+const sub=$('#subkey'),read=$('#readkey'),rss=$('#rssSheet'),input=$('#rssAddr'),cp=$('#rssCopy'),status=$('#rssResponse');
+function shut(){rss.hidden=true;sub.setAttribute('aria-expanded','false')}
+sub.addEventListener('click',()=>{if(!rss.hidden){shut();return}rss.hidden=false;sub.setAttribute('aria-expanded','true');status.textContent=''});
+$('#rssClose').onclick=()=>{shut();sub.focus()};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!rss.hidden){shut();sub.focus()}});
+cp.onclick=async()=>{
+ try{await navigator.clipboard.writeText(input.value);status.textContent=cp.dataset.done}
+ catch{input.focus();input.select();status.textContent=cp.dataset.fail}
+};
+input.onclick=()=>input.select();
+const cfg=window.COPPER_CLICKS||{};
+const remote=cfg.enabled===true&&location.protocol==='https:'&&location.hostname===cfg.host&&location.pathname.startsWith(cfg.path);
+const fmt=new Intl.NumberFormat(document.documentElement.lang);
+for(const [event,key] of [['subscribe',sub],['read',read]]){
+ const out=$('#num-'+event),note=$('#scope-'+event);
+ const storage='cu.tap.1.'+event;
+ let local=Math.max(0,parseInt(saved(storage,'0'),10)||0),base=null,pending=0,offline=!remote,active=false,sending=false,leaving=false;
+ const carry=storage+'.queue';
+ function pickUp(){
+  if(!remote)return;
+  try{const n=Number(sessionStorage.getItem(carry));
+   if(Number.isSafeInteger(n)&&n>0)pending+=n;
+   sessionStorage.removeItem(carry)}catch{}
+ }
+ pickUp();
+ addEventListener('pagehide',()=>{
+  leaving=true;
+  if(!remote)return;
+  const rest=Math.max(0,pending-(sending?1:0));
+  try{if(rest)sessionStorage.setItem(carry,String(rest))}catch{}
+  pending=sending?1:0
+ });
+ function paint(){
+  const personal=offline||base===null;
+  out.textContent=!offline&&base===null&&!local?'…':fmt.format(personal?local:base+pending);
+  note.textContent=offline?note.dataset.local:base===null?note.dataset.wait:pending?note.dataset.sending:note.dataset.global;
+ }
+ async function lookup(op){
+  const stop=new AbortController(),timer=setTimeout(()=>stop.abort(),6500);
+  try{
+   const url=cfg.api+'/'+op+'/'+cfg.prefix+'_'+event;
+   const ans=await fetch(url,{keepalive:true,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:stop.signal});
+   if(op==='get'&&ans.status===404)return 0;
+   if(!ans.ok)throw Error('Counter offline');
+   const reply=await ans.json(),n=Number(reply.value);
+   if(!Number.isSafeInteger(n)||n<0||reply.value==null)throw Error('Invalid number');
+   return n;
+  }finally{clearTimeout(timer)}
+ }
+ async function sync(){
+  if(active||!remote)return;
+  active=true;
+  try{
+   if(base===null||!pending){base=await lookup('get');offline=false;paint()}
+   while(pending&&!leaving){
+    sending=true;base=await lookup('hit');sending=false;--pending;offline=false;paint();
+    if(pending)await new Promise(r=>setTimeout(r,350))
+   }
+  }catch{offline=true;pending=0;base=null;paint()}
+  finally{active=false;sending=false}
+ }
+ key.addEventListener('click',()=>{
+  local=Math.max(local,Number(saved(storage,local))||0)+1;save(storage,local);
+  if(remote){pending++;if(offline)offline=false}
+  paint();sync();
+  if(out.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)out.animate([{transform:'translateY(-2px)',color:'#bd201c'},{transform:'translateY(0)'}],{duration:220})
+ });
+ addEventListener('storage',e=>{if(e.key===storage){local=Number(e.newValue)||0;paint()}});
+ addEventListener('online',sync);
+ addEventListener('pageshow',e=>{if(e.persisted){leaving=false;pickUp();sync()}});
+ let last=Date.now();
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-last>30000){last=Date.now();sync()}});
+ paint();sync()
+}
+})();
+</script></body></html>
