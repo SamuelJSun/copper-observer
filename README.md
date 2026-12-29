@@ -33,8 +33,21 @@ Each issue has eight pages in Chinese and eight in English. The numbers at the e
 
 ---
 
-[支持办报](https://samueljsun.github.io/copper-observer/support.html) · [Support the paper](https://samueljsun.github.io/copper-observer/support.html#en)
+## 支持办报 · Support the paper
 
-本报免费阅读。谢谢你把它转给可能感兴趣的朋友。
+如果哪一版让你想起一位朋友，就把那一版转给他吧。要是还想请我喝杯咖啡，下面留了两个收款码。金额随意，报纸照常免费读。
 
-The paper is free to read. If it brings someone to mind, please send them a copy.
+If a story reminds you of a friend, send them that page. If you’d like to buy me a coffee, you can use either code below. The amount is up to you. The paper is free to read.
+
+<table>
+  <tr>
+    <th align="center">支付宝 · Alipay</th>
+    <th align="center">Monzo</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="./alipay.jpg"><img src="./alipay.jpg" alt="支付宝收款码 · Alipay QR code" width="224"></a></td>
+    <td align="center"><a href="./monzo.jpg"><img src="./monzo.jpg" alt="Monzo 收款码 · Monzo QR code" width="224"></a></td>
+  </tr>
+</table>
+
+[放大或保存收款码](https://samueljsun.github.io/copper-observer/support.html) · [View or save the QR codes](https://samueljsun.github.io/copper-observer/support.html#en)
