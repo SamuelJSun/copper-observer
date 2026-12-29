@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#faf8f1">
+<title>铜业观察 • 试刊号 | The Copper Observer</title>
+<style>*{box-sizing:border-box}
+:root{--ink:#1b1b18;--rust:#a53f1c;--paper:#fffef9;--hair:#bdbab1;--dim:#595853;--ser:Georgia,"Noto Serif CJK SC","Songti SC","STSong","SimSun",serif;--ui:Arial,"Noto Sans CJK SC","PingFang SC","Microsoft Yahei",sans-serif;color:var(--ink);font-family:var(--ser);font-size:16px}
+body{margin:0;background:#e9e8e2;min-height:100vh;padding:18px 14px 0;overflow-x:hidden}
+body.large{--scale:1.15}
+button,a{color:inherit;cursor:pointer}button{background:none;border:0;padding:0;font:inherit;line-height:inherit;-webkit-tap-highlight-color:transparent}button:disabled{cursor:default;color:#77766f}button:hover:not(:disabled),a:hover{color:var(--rust)}a{text-underline-offset:4px;text-decoration-thickness:1px}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,#monthly:focus-visible{outline:2px solid var(--rust);outline-offset:3px}main:focus{outline:0}
+[hidden]{display:none!important}.sr{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+#frame{max-width:1230px;margin:auto;perspective:2600px}
+.paper{position:relative;background:var(--paper);padding:0 clamp(20px,3.15vw,48px);border:1px solid #d1cfc8;box-shadow:0 2px 0 -1px #cdcbc0,0 5px 0 -2px #faf9f2,0 6px 0 -2px #c9c8c0,0 10px 0 -4px #fbfaf4,0 18px 32px -13px #433e3242;transition:max-width .4s ease;margin:auto;max-width:1230px;isolation:isolate}
+.paper:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;background:linear-gradient(90deg,transparent 49.2%,#76521a04 49.95%,#73582808 50%,#faf6e900 50.8%),linear-gradient(180deg,transparent 56%,#83704a04 56.9%,#83704a09 57%,transparent 57.45%)}
+.banner{display:grid;grid-template-columns:1fr 52% 1fr;align-items:center;padding:20px 0 16px;gap:10px}
+.dateline{font:14px/1.85 var(--ui);color:var(--dim)}time{color:var(--ink);font-weight:600;font-size:15px}
+h1,h2,h3,p,figure,blockquote,dl{margin:0}h1{font-size:1rem;line-height:1;text-align:center}.home{width:100%;color:#141411}.home svg{display:block;width:100%;max-height:72px;margin:auto;overflow:visible}.home span{display:flex;justify-content:center;align-items:center;gap:12px;font-size:clamp(16px,1.5vw,21px);letter-spacing:.36em;padding-left:.36em;font-weight:900;margin-top:3px}.home span:before,.home span:after{content:"";width:42px;height:1px;background:#969286}
+.tools,.pagers,.cycles,.ranges,.mtabs,.sections,.labpresets{display:flex;align-items:center;gap:18px}
+.tools,.pagers,.cycles,.mbar,.ranges,.quotes,.under,.kicker,footer,.colophon,.marginal,.liveintro,.labpresets,.refs,.readrow,dt,.storylink{font:14px/1.5 var(--ui)}
+.tools{justify-content:flex-end;gap:13px}.tools button{height:40px;align-items:center;display:flex;gap:7px;white-space:nowrap}.tools #size{display:block;font-family:Georgia,serif;letter-spacing:-.04em;font-weight:bold}.tools i{height:20px;width:1px;background:var(--hair)}[aria-pressed=true]#size{color:var(--rust)}
+nav,.mbar,.under,.kicker,.quotes,footer,.readrow,.opinion,.labpresets{display:flex;justify-content:space-between;align-items:center}
+nav{border-top:3px double var(--ink);border-bottom:1px solid var(--ink);min-height:47px}
+.sections{font-size:16px;font-weight:bold;gap:clamp(18px,3vw,44px)}.sections button{height:45px;position:relative;white-space:nowrap}.sections [aria-current=page]{color:var(--rust)}.sections [aria-current=page]:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:3px;background:var(--rust)}
+.page-id{font:bold 15px Georgia;word-spacing:3px;font-variant-numeric:tabular-nums}.pagers button{min-height:38px}
+main{position:relative;isolation:isolate;overflow:clip;touch-action:pan-y pinch-zoom}
+.page{padding:22px 0 24px;min-height:450px}
+.covergrid,.leadgrid,.divide,.labgrid{display:grid;grid-template-columns:minmax(0,1.96fr) minmax(0,1fr);gap:28px}
+.covergrid{padding-bottom:19px}.leadgrid{border-top:3px double var(--ink);padding-top:20px}
+.teaser,.number,.rail{border-left:1px solid var(--hair);padding-left:26px}
+.kicker{letter-spacing:.08em;color:var(--rust);font-weight:bold;line-height:1.6}.kicker span+span{font:normal 13px var(--ui);color:var(--dim);letter-spacing:.06em}
+img{max-width:100%;display:block;mix-blend-mode:multiply;object-fit:contain}
+#comic{display:flex;align-items:center;flex-direction:column;margin:auto;width:100%;font-size:calc(1.08rem * var(--scale,1));line-height:1.55;font-weight:700}#comic img{width:100%;height:clamp(190px,22vw,276px);margin:4px auto}.caption{letter-spacing:.02em}
+#markets{min-width:0;touch-action:pan-y pinch-zoom;display:flex;flex-direction:column}
+.mbar{border-bottom:1px solid var(--hair);min-height:36px;gap:4px}.mtabs{gap:22px}.mtabs button,.ranges button{color:var(--dim);white-space:nowrap}.mtabs button{font-weight:600;font-size:16px;position:relative;padding:0 0 10px}
+.mtabs button[aria-pressed=true]{color:var(--ink)}.mtabs button[aria-pressed=true]:after{position:absolute;bottom:-1px;content:"";height:2px;background:var(--ink);left:0;right:0}
+.cycles{margin-top:-9px;font:14px Georgia,serif;gap:4px}.cycles button{font:24px/30px Georgia;width:32px;height:32px}.cycles span{min-width:34px;text-align:center}
+#hist,#live{display:flex;flex:1;flex-direction:column}.quotes{padding:14px 0 7px;gap:6px}.mnote,.unit,.under,.liveintro{color:var(--dim)}.quotes b{font:normal clamp(37px,3.6vw,53px)/1.12 Georgia,"Times New Roman",serif;letter-spacing:-.045em;font-variant-numeric:lining-nums tabular-nums;display:inline-block;margin:3px 10px 0 0}.unit{white-space:nowrap}
+.ranges{gap:4px;margin-top:12px}.ranges button{font-size:14px;padding:5px 10px}.ranges button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+#monthly{position:relative;flex:1;min-height:190px;width:100%;cursor:crosshair;user-select:none}
+#chart{position:absolute;inset:0;width:100%;height:100%;overflow:visible;font:13px var(--ui);font-variant-numeric:tabular-nums}
+.under{gap:6px;margin-top:6px}.under a{font-size:13px;text-decoration:none}.under a:hover{text-decoration:underline}.under span{font-size:14px}.under button{white-space:nowrap;text-decoration:underline;text-underline-offset:4px}
+.liveintro{margin-top:10px;line-height:1.5}.liveintro strong{color:var(--ink)}#embed{display:grid;align-items:center;position:relative;flex:1;min-height:267px;margin-top:6px;isolation:isolate}
+#embed .tradingview-widget-container{position:absolute;inset:0;min-width:0}.tradingview-widget-copyright{text-align:center;font:13px/28px var(--ui);min-height:28px}.tradingview-widget-copyright a{color:#3b5587}.fail{padding:24px 15px;text-align:center;font:15px/1.8 var(--ui);border-block:1px solid var(--hair)}.fail a{display:inline-block;color:#394b70;font-weight:600;margin-top:6px}
+h2{line-height:1.35;letter-spacing:-.045em;font-weight:900;text-wrap:pretty}
+.lead h2{font-size:calc(clamp(27px,2.8vw,39px) * var(--scale,1));margin:10px 0}.lead h2 button{text-align:left;letter-spacing:inherit}.lead p,.number p,.lab p,.opinion p,.prose p,.rail dd,.intro{font-size:calc(1.08rem * var(--scale,1));line-height:1.84;text-align:justify}
+.number b{font:normal 43px/1.5 Georgia;letter-spacing:-.05em}.number small{font:18px var(--ser)}.storylink{margin-top:13px;color:var(--rust);font-weight:600;border-bottom:1px solid;letter-spacing:.05em}
+.inside h2{font-size:calc(clamp(32px,3.8vw,52px) * var(--scale,1));margin:10px 0 14px}.inside .intro{font-size:calc(1.2rem * var(--scale,1));color:#4c4b44;margin:0 0 16px}.divide,.labgrid{padding-top:20px;border-top:1px solid var(--hair)}.divide{gap:36px}
+.prose p{font-size:calc(1.125rem * var(--scale,1));margin-bottom:16px;line-height:1.95}.ref{display:inline-block;font:700 13px var(--ui);color:var(--rust);vertical-align:super;padding:0 3px;text-decoration:none}.ref:before{content:'['}.ref:after{content:']'}
+h3,summary{font-size:calc(1.34rem * var(--scale,1));margin-bottom:10px;line-height:1.45;font-weight:800}.prose h3{margin-top:22px}
+.rail h3{margin-bottom:14px}.rail dt{color:var(--rust);font-weight:bold;border-top:1px solid var(--hair);padding:10px 0 4px}.rail dd{margin:0 0 10px;font-size:calc(1rem * var(--scale,1))}.marginal,.lab p.marginal{font:calc(.92rem * var(--scale,1))/1.75 var(--ui);color:var(--dim);margin-top:12px}.labgrid{grid-template-columns:43% 1fr;gap:4%;align-items:center}.labgrid img{width:100%;max-height:465px}
+figcaption{font-size:calc(1.15rem * var(--scale,1));line-height:1.7;font-weight:bold;text-align:center;padding-top:10px}.readrow{margin-top:16px}.readrow output{font:bold 20px Georgia,var(--ser);color:var(--rust)}#flow{width:100%;margin:7px 0;accent-color:var(--rust);cursor:pointer;height:30px}
+#pipes button{width:100%;display:grid;grid-template-columns:2.5em 1fr 6.1em 3.2em;gap:8px;align-items:center;font:15px var(--ui);margin:10px 0}
+.tube{height:18px;background:repeating-linear-gradient(130deg,#f2efe8,#f2efe8 2px,#dedbd3 2px,#dedbd3 3px);border-block:1px solid #76716b;display:flex;align-items:stretch}.tube i{background:#216066;display:block;transition:width .24s}.lab em{border:1px solid;padding:4px 1px;color:#216066;font:14px var(--ui)}.lab [aria-pressed=false] em{color:var(--rust)}.lab [aria-pressed=false] .tube{opacity:.45}
+.labtotal{border-block:1px solid var(--hair);padding:12px 0;margin:16px 0 13px}.labtotal b{font-size:calc(1.1rem * var(--scale,1))}.labtotal p{font-size:calc(1rem * var(--scale,1));margin-top:5px}.labpresets{gap:10px;justify-content:flex-start}.labpresets button,.tucked button{border:1px solid var(--ink);padding:7px 12px}.opinion{margin-top:22px;padding:18px 0 3px;border-top:3px double;border-bottom:0;gap:24px}.opinion h3{color:var(--rust);white-space:nowrap;margin:0}
+.equation{background:#f4f1e9;font:clamp(19px,2.3vw,30px) Georgia,var(--ser);padding:26px 12px;text-align:center;margin:16px 0}.equation strong{color:var(--rust)}summary{border-top:1px solid var(--hair);cursor:pointer;padding-top:14px;font-size:1.1rem}
+.refs{padding-left:1.65em;margin:0}.refs li{padding:9px 0;border-top:1px solid var(--hair)}.refs li.warm{background:#f5e5d3}.refs a{font: bold calc(1rem * var(--scale,1)) var(--ser);text-decoration-color:var(--hair)}.refs li span{display:block;color:var(--dim);margin-top:6px}.refs li::marker{color:var(--rust);font-family:Georgia;font-weight:bold}
+footer{border-top:1px solid;padding:7px 0 9px}footer>span:last-child{font-family:Georgia}footer .pagers{padding-right:48px}.colophon{font:13px/1.75 Georgia,var(--ui);color:#55544f;text-align:center;padding:23px 0;letter-spacing:.05em}.colophon span{letter-spacing:normal}
+.tucked{padding:12px 0 24px;border-block:3px double}.brief{display:flex;align-items:center;gap:6%}.brief img{width:39%}.brief h2{font-size:clamp(23px,2.3vw,36px);margin:10px 0 18px}.tucked button{background:var(--ink);color:white;font:16px var(--ui)}.tucked button:hover{color:#f3b78d}.folded .paper{max-width:720px;transform:rotate(-.5deg);box-shadow:0 1px #aaa698,0 3px #fff,0 4px #c2bcad,0 6px #fff,0 8px #bebbae,0 10px #fff,0 12px #b6b3a6,0 25px 36px -10px #29241854}.folded nav,.folded main,.folded footer,.folded .tools{display:none}.folded .banner{grid-template-columns:1fr 1.7fr}.folded .paper{padding-bottom:18px}.folded .paper:after{background:linear-gradient(180deg,transparent 91%,#634e2422 100%)}
+.leaf{position:absolute;inset:0;z-index:4;background:var(--paper);pointer-events:none;transform-origin:left center;overflow:hidden;box-shadow:5px 0 15px #41351d36;backface-visibility:hidden}.leaf:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#21180224,#faefe177 18%,transparent 44%,#45351b17)}.leaf.reverse{transform-origin:right center}
+@media(max-width:940px){
+body{padding:10px 6px 0}.paper{padding-inline:20px}.banner{grid-template-columns:1fr 50% 1fr;padding-block:15px;gap:5px}.dateline,time{font-size:13px}.covergrid,.leadgrid{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:19px}.teaser,.number,.rail{padding-left:18px}.mtabs{gap:13px}.mtabs button{font-size:15px}.cycles button{width:26px}.ranges button{padding:5px 7px}#comic img{height:auto;max-height:245px}.labgrid{grid-template-columns:40% 1fr}.tools{gap:10px}.tools button{gap:4px}.divide{grid-template-columns:1.75fr 1fr;gap:18px}#monthly{min-height:180px}.labpresets{flex-wrap:wrap}
+}
+@media(max-width:740px){
+body{padding:0 0 8px}.paper{border:0;padding-inline:clamp(13px,4.4vw,25px)}.paper:after{display:none}.banner,.folded .banner{grid-template-columns:1fr auto;padding:4px 0 10px;row-gap:6px}.dateline{display:flex;align-items:center;gap:10px}.dateline div{font-size:12px}.tools{gap:9px}.tools button{font-size:13px}.tools #size span{font-size:16px!important}.tools #size span+span{font-size:20px!important}.tools svg{display:none}h1{grid-column:1/-1;grid-row:2;width:94%;max-width:448px;margin:auto}.home span{font-size:16px}.home svg{max-height:60px}.sections{width:100%;font-size:15px;gap:6px;justify-content:space-around}.sections button{height:40px}nav{min-height:40px}nav .pagers{display:none}.page{padding-block:16px}.covergrid,.leadgrid,.labgrid,.divide{display:contents}#a1:not([hidden]){display:flex;flex-direction:column;gap:17px}.teaser,.number,.rail{border-left:0;border-top:1px solid var(--ink);padding:14px 0 0}.lead{order:1;border-top:3px double;padding-top:14px}.teaser{order:2}.number{order:3}.mtabs button{font-size:14px}.mtabs{gap:15px}.cycles{gap:0}.cycles button{width:24px}.cycles span{font-size:13px;min-width:28px}.mbar{min-height:32px}.mnote,.unit,.under a,.under span{font-size:13px}.quotes{padding-top:10px}.quotes b{font-size:35px;margin-right:6px}.ranges{gap:0}.ranges button{font-size:13px;padding:6px}.lead h2{font-size:calc(1.75rem * var(--scale,1))}.lead p,.number p,.prose p,.lab p,.opinion p,.inside .intro{font-size:calc(1.05rem * var(--scale,1));line-height:1.85}.kicker{font-size:14px}.kicker span+span{font-size:12px}.inside h2{font-size:calc(1.95rem * var(--scale,1));line-height:1.4}.prose,.lab,.rail{margin-top:18px}.labgrid img{max-height:325px}.lab{border-top:1px solid var(--hair);padding-top:16px}.opinion{display:block}.opinion h3{margin-bottom:10px}.number b{line-height:1.45}.labpresets button{padding:6px 9px}.colophon{padding:21px 18px 12px}.colophon span{display:block}.folded .paper{transform:none;margin:12px 6px}.folded .dateline{margin:8px auto;grid-column:1/-1}.folded h1{width:80%}.brief{gap:4%}.brief h2{font-size:21px}.tucked .kicker{font-size:12px}.tucked button{font-size:14px}.pagers{gap:12px}footer .pagers{padding-right:0}footer>span:last-child{display:none}footer{font-size:13px}#comic img{max-height:295px}#chart{font-size:12px}.under{flex-wrap:wrap}
+}
+@media(max-width:370px){.dateline div{display:none}.mtabs{gap:9px}.ranges button{padding:4px}.quotes b{font-size:30px}.cycles span{display:none}.kicker{letter-spacing:0}.tools{gap:7px}.pagers{gap:8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{body,#frame,.paper{margin:0;padding:0;box-shadow:none;background:white;max-width:none;transform:none;border:none}.page,.folded main,.page[hidden],#a1[hidden]{display:block!important}.tucked,.colophon,.tools,.pagers,nav,.storylink,.labpresets,#flow,.cycles,.ranges,#live,.leaf{display:none!important}#hist{display:flex!important}.inside{break-before:page}.page{min-height:0}.banner{display:block}.banner h1{max-width:400px;margin:auto}.covergrid,.leadgrid,.divide,.labgrid{display:grid}.teaser,.number,.rail{border-top:none}.page p,.page dd{font-size:14px}.page h2{font-size:28px}.mtabs button:not(:first-child){display:none}.paper:after{display:none}}
+
+.hinge{position:absolute;left:0;right:0;z-index:15;pointer-events:none;transform-origin:top;transform-style:preserve-3d}
+.reverseSheet{position:absolute;inset:0;backface-visibility:hidden;transform:rotateX(180deg);background:linear-gradient(#fffcf5,#fdfbf5 86%,#e6e4db);box-shadow:0 0 24px #16130840;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;border:1px solid var(--hair)}
+.reverseSheet strong{font-size:32px;letter-spacing:.16em}.reverseSheet span{letter-spacing:.06em;font:14px Georgia}
+@media(max-width:480px){.lead h2 wbr{display:block}.lead h2 button{max-width:100%;text-wrap:balance}.dateline{gap:7px}.tools{gap:7px}.dateline time{font-size:12px}.mtabs button{font-size:14px}}
+</style></head>
+<body>
+<div id="frame">
+<div class="paper" id="paper">
+<header>
+<div class="banner">
+<div class="dateline"><time datetime="2026-12-28">2026 年 12 月 28 日</time><div>星期一 · 试刊号</div></div>
+<h1><button class="home" aria-label="铜业观察，返回头版" data-p="0"><svg viewBox="-6 -742 8941 976" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Copper Observer"><g transform="scale(1 -1)" fill="currentColor"><path transform="translate(-30)" d="M798 659V691C766 664 718 641 672 641C621 641 571 648 522 655C461 666 374 680 337 680C247 680 166 643 103 590C61 553 30 506 30 455C30 417 56 384 88 359L171 427L169 437C132 458 97 487 97 526C97 540 102 556 115 567C134 583 169 586 196 586C229 586 345 563 420 549C362 500 318 441 286 378C291 362 300 347 311 333C327 313 345 294 364 276C394 248 436 206 436 182C436 160 425 142 407 127C378 134 346 135 316 135C244 100 182 54 125 3L137 -15C166 7 189 24 225 37C239 42 258 42 276 42C314 42 360 24 399 8C446 -12 496 -30 549 -30C613 12 675 57 730 107L719 131C695 115 671 99 643 88C626 80 607 74 588 74C550 74 481 101 433 120C480 156 549 212 549 247C549 276 501 321 467 353C449 370 432 390 417 409C406 422 398 442 398 458C398 494 414 515 446 543C487 536 543 528 585 528C617 528 648 532 677 541Z"/><path transform="translate(696)" d="M507 271 504 410C455 428 407 448 362 471C317 439 269 405 218 377L220 507C220 559 231 612 276 649C287 658 298 665 310 672L292 687C244 662 188 628 137 597L113 673L94 664C101 587 104 509 104 432C104 308 97 185 88 62C114 35 137 6 156 -24C192 6 230 36 272 60C252 82 234 104 218 128C214 162 213 196 213 230C213 269 215 308 218 347L272 379C308 372 350 354 382 337C388 263 394 189 394 115C394 27 385 -27 376 -60C369 -84 359 -111 341 -128C318 -150 290 -174 268 -189L292 -203C368 -148 435 -88 484 -31C497 28 501 89 504 150Z"/><path transform="translate(1141)" d="M429 362C377 395 331 433 286 471L94 370C85 312 80 253 80 194C80 158 82 122 85 86C129 45 176 6 229 -28C297 10 362 51 426 92L417 108C382 91 338 73 307 68C259 98 232 116 206 136C194 143 188 181 188 181C269 240 368 311 429 362ZM324 316C282 281 231 245 186 214C186 285 192 330 207 399C222 387 285 340 324 316Z"/><path transform="translate(1717)" d="M729 553V578C718 575 700 572 692 572C681 572 670 572 662 579C631 605 620 641 612 677C511 661 420 620 338 568L313 593C242 562 139 501 118 485C89 429 71 368 71 306C71 212 107 118 186 50C259 -11 363 -32 465 -32C494 -32 522 -28 550 -22L716 81L712 108L596 54C579 46 555 45 534 45C446 45 363 78 300 131C226 194 199 283 199 371C199 403 202 435 213 465C222 489 234 512 255 529C272 544 295 553 319 555C316 549 315 542 315 533C315 506 326 468 335 435C344 404 351 373 351 341C351 315 335 292 314 274C296 259 276 244 251 237L271 223C310 236 349 250 386 266C410 278 434 289 454 306C481 329 487 363 487 395C487 420 479 453 468 481C458 506 447 538 447 555C447 571 453 589 466 601C472 606 480 609 489 611C503 587 520 562 538 540C545 531 556 524 566 518C573 514 581 513 589 513C624 513 702 542 729 553Z"/><path transform="translate(2355)" d="M515 337 514 410C451 426 390 449 336 482C269 440 200 400 129 362C115 283 107 204 107 124C107 104 107 85 108 65C153 28 202 -4 254 -34C337 0 417 41 490 89C503 132 508 177 511 221C514 260 515 298 515 337ZM405 272C405 199 396 126 377 55C322 69 274 98 232 131C228 167 225 203 225 238C225 318 241 372 256 397C302 378 350 361 401 354C403 327 405 299 405 272Z"/><path transform="translate(2888)" d="M519 310C519 338 516 399 511 425L376 482L233 386V428C216 441 201 456 189 473C181 484 174 496 174 510C174 525 183 539 193 552L173 558C133 520 95 481 65 437C72 410 94 380 117 359V97C81 85 34 41 -2 8L10 -9C40 14 77 32 118 32L112 -202L129 -208L242 -161C237 -100 233 -39 233 22C272 17 308 3 337 -19C384 19 434 55 489 84C512 167 519 225 519 310ZM404 202C404 157 401 119 390 77C342 105 287 122 233 130V356L283 391C318 381 361 363 394 349C400 302 404 252 404 202Z"/><path transform="translate(3427)" d="M519 310C519 338 516 399 511 425L376 482L233 386V428C216 441 201 456 189 473C181 484 174 496 174 510C174 525 183 539 193 552L173 558C133 520 95 481 65 437C72 410 94 380 117 359V97C81 85 34 41 -2 8L10 -9C40 14 77 32 118 32L112 -202L129 -208L242 -161C237 -100 233 -39 233 22C272 17 308 3 337 -19C384 19 434 55 489 84C512 167 519 225 519 310ZM404 202C404 157 401 119 390 77C342 105 287 122 233 130V356L283 391C318 381 361 363 394 349C400 302 404 252 404 202Z"/><path transform="translate(3884)" d="M429 362C377 395 331 433 286 471L94 370C85 312 80 253 80 194C80 158 82 122 85 86C129 45 176 6 229 -28C297 10 362 51 426 92L417 108C382 91 338 73 307 68C259 98 232 116 206 136C194 143 188 181 188 181C269 240 368 311 429 362ZM324 316C282 281 231 245 186 214C186 285 192 330 207 399C222 387 285 340 324 316Z"/><path transform="translate(4317)" d="M453 394V407C442 403 426 398 417 398C409 398 401 400 395 405C375 422 359 448 343 471L236 380V411L151 473L12 382L23 368L67 380C85 369 99 355 114 340C117 296 118 266 118 222C118 187 117 119 105 76C149 44 192 11 230 -26L403 80L402 101L313 70L251 118C243 126 236 136 235 147L233 236C233 286 235 341 237 359C241 363 250 370 255 373L301 334C316 322 324 316 339 316C345 316 348 318 351 320C387 343 425 368 453 394Z"/><path transform="translate(4977)" d="M881 378C881 422 876 466 861 508C849 540 833 571 804 595C774 621 735 636 695 648C642 662 586 669 530 672C496 674 439 676 427 679C417 681 407 687 407 696C407 707 412 717 418 726H393C383 713 349 681 331 668C300 643 296 632 296 608C296 598 314 572 360 572C374 572 389 572 404 573C425 575 447 576 472 576C520 576 548 573 594 563C626 556 658 547 682 527C708 505 723 476 734 446C747 408 752 367 752 327C752 277 747 226 732 177C720 142 704 101 672 76C653 62 628 47 602 47C537 47 504 57 455 74C399 93 340 110 282 124C253 131 234 133 212 133C244 154 277 186 300 216C314 235 321 254 321 276C321 286 316 300 311 309C292 343 276 370 252 402C230 433 205 484 205 500C205 535 235 559 261 577L247 591C174 551 97 478 97 434C98 404 122 362 148 330C169 304 186 280 200 254C209 236 217 218 217 199C217 181 210 164 195 152C170 131 135 122 100 114L11 4L32 -18C62 11 101 36 148 36C183 36 232 21 273 8C334 -11 396 -29 460 -29C515 -29 567 -10 615 13C683 46 743 83 800 134C852 208 881 292 881 378Z"/><path transform="translate(5788)" d="M504 314C504 347 503 381 501 414C454 433 397 457 362 474L220 384L211 388V495C211 521 212 547 220 573C225 590 234 607 247 620C269 642 287 659 314 678L298 691C244 667 185 630 131 596L106 674L86 666C96 582 99 496 99 411C99 298 99 183 86 71C124 33 168 0 214 -32C310 2 398 48 485 96C499 168 504 241 504 314ZM386 252C386 229 385 205 382 180C378 137 369 94 349 54C327 57 307 66 288 77C261 92 235 114 214 132L213 348C230 361 263 380 285 384C315 376 340 367 380 347C384 315 386 284 386 252Z"/><path transform="translate(6332)" d="M482 442 471 461C447 445 411 428 387 428C367 428 347 432 330 442L264 480L77 377V238C77 231 78 224 82 218C94 200 108 180 123 167L218 214C232 220 246 225 262 225C286 225 304 210 319 195C322 167 324 139 324 112C324 88 323 61 319 38C270 76 193 131 154 131C136 131 119 129 102 125L-24 26L-13 10C12 26 41 41 73 41C99 41 122 32 144 21C175 6 202 -14 227 -35C289 -4 356 21 423 44C437 83 442 124 442 165C442 199 438 233 433 266C414 280 393 292 371 302C320 279 267 256 216 239C197 269 188 306 188 339C188 362 192 385 197 408C223 390 250 373 279 359C298 351 321 342 339 342Z"/><path transform="translate(6750)" d="M429 362C377 395 331 433 286 471L94 370C85 312 80 253 80 194C80 158 82 122 85 86C129 45 176 6 229 -28C297 10 362 51 426 92L417 108C382 91 338 73 307 68C259 98 232 116 206 136C194 143 188 181 188 181C269 240 368 311 429 362ZM324 316C282 281 231 245 186 214C186 285 192 330 207 399C222 387 285 340 324 316Z"/><path transform="translate(7183)" d="M453 394V407C442 403 426 398 417 398C409 398 401 400 395 405C375 422 359 448 343 471L236 380V411L151 473L12 382L23 368L67 380C85 369 99 355 114 340C117 296 118 266 118 222C118 187 117 119 105 76C149 44 192 11 230 -26L403 80L402 101L313 70L251 118C243 126 236 136 235 147L233 236C233 286 235 341 237 359C241 363 250 370 255 373L301 334C316 322 324 316 339 316C345 316 348 318 351 320C387 343 425 368 453 394Z"/><path transform="translate(7596)" d="M507 316C507 349 506 382 504 415L365 476L219 387L221 416C195 442 159 479 159 500C159 515 166 530 177 542L157 546C115 509 56 456 56 422C56 402 79 376 98 355C101 308 104 258 104 212C104 163 104 103 95 66C140 39 181 8 216 -28L469 80C491 120 497 164 502 208C506 244 507 280 507 316ZM389 263C389 196 382 131 360 67C357 58 346 56 343 56C339 56 332 58 329 59C295 76 260 95 237 114C230 120 224 126 221 133C219 138 219 146 219 152V361C237 373 264 389 288 389C299 389 355 365 386 349C388 320 389 291 389 263Z"/><path transform="translate(8039)" d="M429 362C377 395 331 433 286 471L94 370C85 312 80 253 80 194C80 158 82 122 85 86C129 45 176 6 229 -28C297 10 362 51 426 92L417 108C382 91 338 73 307 68C259 98 232 116 206 136C194 143 188 181 188 181C269 240 368 311 429 362ZM324 316C282 281 231 245 186 214C186 285 192 330 207 399C222 387 285 340 324 316Z"/><path transform="translate(8472)" d="M453 394V407C442 403 426 398 417 398C409 398 401 400 395 405C375 422 359 448 343 471L236 380V411L151 473L12 382L23 368L67 380C85 369 99 355 114 340C117 296 118 266 118 222C118 187 117 119 105 76C149 44 192 11 230 -26L403 80L402 101L313 70L251 118C243 126 236 136 235 147L233 236C233 286 235 341 237 359C241 363 250 370 255 373L301 334C316 322 324 316 339 316C345 316 348 318 351 320C387 343 425 368 453 394Z"/></g></svg><span>铜业观察</span></button></h1>
+<div class="tools"><a href="../index.html" style="white-space:nowrap">往期</a><button id="size" aria-pressed="false" title="大字阅读" aria-label="大字阅读"><span style="font-size:17px">A</span><span style="font-size:22px">A</span></button><i></i><button id="fold"><svg width="21" height="20" viewBox="0 0 24 22" aria-hidden="true" stroke="currentColor" stroke-width="1.55" fill="none" stroke-linejoin="round"><path d="M3 2h17v17H3zM3 10h17M6 5h11M6 7h6M6 13h5v3H6zM13 13h4m-4 3h4"/></svg>折起报纸</button></div>
+</div>
+<nav aria-label="版面目录">
+<div class="sections"><button data-p="0">头版</button><button data-p="1">全球矿山</button><button data-p="2">火柴人实验室</button><button data-p="3">查证室</button></div>
+<div class="pagers"><button data-step="-1">上一版</button><span class="page-id">A1 / 4</span><button data-step="1">下一版</button></div>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<section class="page" id="a1" aria-label="头版">
+<div class="covergrid">
+<div id="markets" aria-label="横向切换铜价图">
+<div class="mbar">
+<div class="mtabs"><button data-m="0" aria-pressed="true">国际铜价</button><button data-m="1" aria-pressed="false">币安永续</button><button data-m="2" aria-pressed="false">铜差价合约</button></div>
+<div class="cycles"><button id="prevM" aria-label="上一张行情图">‹</button><span id="seq">1 / 3</span><button id="nextM" aria-label="下一张行情图">›</button></div>
+</div>
+<div id="hist">
+<div class="quotes">
+<div><div class="mnote" id="mnote">2026 年 11 月 · 历史月均价</div><b id="price">13,108.56</b><span class="unit">美元 / 吨</span></div>
+<div class="ranges"><button data-n="12">1 年</button><button data-n="36" aria-pressed="true">3 年</button><button data-n="60">5 年</button></div>
+</div>
+<div id="monthly" tabindex="0" role="slider" aria-label="逐月查看国际铜价，左右键选择月份" aria-valuemin="1" aria-valuemax="36"><svg id="chart" aria-hidden="true"></svg></div>
+<div class="under"><a href="https://fred.stlouisfed.org/series/PCOPPUSDM">IMF 数据 · FRED</a><span id="change"></span></div>
+</div>
+<div id="live" hidden><div class="liveintro" id="contract"></div><div id="embed"></div><div class="under"><span id="netnote" aria-live="polite"></span><button id="retry">重新加载</button></div></div>
+</div>
+<aside class="teaser">
+<div class="kicker"><span>火柴人实验室</span><span>漫画 · A3</span></div>
+<button data-p="2" id="comic" title="翻到漫画与互动实验"><img id="firstArt" src="pipes.png" alt="安第斯山间，一条管道正流水，另一条管道前却拉着贵宾绳。">
+<span class="caption">“这根管子给谁留的？”<br>“给下一次意外。”</span></button>
+</aside>
+</div>
+<div class="leadgrid">
+<article class="lead">
+<div class="kicker"><span>智利 / 洛斯布龙塞斯</span><span>全球矿山 · A2</span></div>
+<h2><button data-p="1">一根管道就够用，<wbr>为什么整座铜矿还得停？</button></h2>
+<p>安第斯山上的积雪还在融化。智利环境法院同意把停产措施延长至明年 1 月 15 日。矿区两条管线，随便挑一条，输送能力都超过了眼下的需要。另一根管子得留给谁？</p>
+<button class="storylink" data-p="1">阅读全文</button>
+</article>
+<aside class="number"><div class="kicker"><span>数字背后</span><span>查证室 · A4</span></div><b>8,117 <small>吨</small></b>
+<p>用去年产量乘以停产天数占比，就能算出损失了多少铜吗？</p><button class="storylink" data-p="3">核对这笔账</button></aside>
+</div>
+</section>
+<section class="page inside" id="a2" aria-label="全球矿山" hidden>
+<div class="kicker"><span>全球矿山 / 智利</span><span>LOS BRONCES · A2</span></div>
+<h2>矿浆停了，输矿管却有了新任务</h2>
+<p class="intro">12 月 24 日以来，圣弗朗西斯科溪未再录得新的排液。四天后，智利矿业部仍没有给出矿山复工的日期。</p>
+<div class="divide">
+<article class="prose">
+<p><b>在安第斯山上，</b>洛斯布龙塞斯矿山的工人把开采出来的矿石磨碎，制成矿浆。矿浆得沿着一条长达 56 公里的输送通道，抵达拉斯托尔托拉斯浮选厂，才能进一步分选出铜和钼。<a href="#s3" class="ref">3</a></p>
+<p>现在，矿浆管线派上了另一个用场。矿区阴极铜厂的水管理系统发生排液事件。企业称，此前降雪量异常，随后大量融雪加重了系统负担。环境监管机构需要找到一条可靠的出路，把中和后的溶液送走。<a href="#s1" class="ref">1</a><a href="#s5" class="ref">5</a></p>
+<h3>多出来的那一根</h3>
+<p>从环境法院公布的材料看，原有的尾矿输送系统已接近极限，通往水库的管道又多次破裂，缺少替代路线。两条矿浆管线，一条每秒能输送 890 升，另一条能送 1,300 升。需要输送的中和溶液流量约为每秒 637 升。<a class="ref" href="#s1">1</a></p>
+<p>既然一条就够，能否留下另一条运矿？监管部门要求整个矿浆输送系统随时能为其他管路提供应急支援。把一根管子留给矿浆，就得回答另一个问题。正在输水的管路一旦破裂，水能立刻改走哪条路？</p>
+<h3>日历上的日期，管道里的水</h3>
+<p>12 月 28 日，智利矿业部报告，中和厂澄清设备投入运行，将发生故障后的应对时间从 10 小时延长到 30 小时。通往浮选厂的新输水管道仍在建设中。英美资源集团表示，还要完成必要的整改，并满足主管部门的要求，才会恢复采矿。<a class="ref" href="#s2">2</a><a class="ref" href="#s4">4</a></p>
+</article>
+<aside class="rail"><h3>停产时间线</h3>
+<dl><dt>12 月 19 日</dt><dd>法院首次授权采取停产措施。</dd><dt>12 月 23 日</dt><dd>法官现场查验。拉罗马纳区设计配置的 8 台泵中，5 台当时可以运转。</dd><dt>12 月 28 日</dt><dd>法院公布延期决定，矿业部同日通报应急处置进度。</dd><dt>12 月 29 日至次年 1 月 15 日</dt><dd>延长 18 个日历日，暂停采矿及生产铜的冶金活动。应急处置、环境监测和必要安全作业继续。</dd></dl>
+<p class="marginal">地质矿业部门的另一道停工令没有自动复产日期。<a class="ref" href="#s2">2</a></p>
+<button class="storylink" data-p="2">动手试试两根管子</button></aside>
+</div>
+</section>
+<section class="page inside" id="a3" aria-label="火柴人实验室" hidden>
+<div class="kicker"><span>火柴人实验室 / 漫画与评论</span><span>THE SPARE PIPE · A3</span></div>
+<h2>空着的管子，今天干了什么？</h2>
+<div class="labgrid"><figure><img src="pipes.png" alt="戴橙色安全帽的火柴人在一根空管前拦起贵宾绳，旁边的火柴人困惑地挠头。"><figcaption>“这一根空了一整天，算旷工吗？”<br>“算值班。”</figcaption></figure>
+<article class="lab">
+<h3>假如有一根突然停了</h3>
+<p>把现场简化为两条平行管线。拖动滑块改变来水量，点按管道开关，看看每秒有多少水来不及送走。</p>
+<div class="readrow"><label for="flow">来水量</label><output id="qty" for="flow"></output></div>
+<input type="range" min="0" max="2400" step="1" value="637" id="flow">
+<div id="pipes"><button aria-pressed="true" data-q="890"><strong>甲管</strong><span class="tube"><i></i></span><span>890 升/秒</span><em>可用</em></button><button aria-pressed="true" data-q="1300"><strong>乙管</strong><span class="tube"><i></i></span><span>1,300 升/秒</span><em>可用</em></button></div>
+<div class="labtotal" aria-live="polite"><b id="result"></b><p id="tail"></p></div>
+<div class="labpresets"><button id="reset">恢复现场流量</button><button id="heavy">试试每秒 1,000 升</button></div>
+<p class="marginal">只计算额定流量，假定两管可独立运行且流量可分配。未计扬程、切换时间、蓄水和其他管线。637 升/秒是待输送的中和溶液估计流量，不能据此计算河流污染量。<a class="ref" href="#s1">1</a></p>
+</article></div>
+<div class="opinion"><h3>编后小记</h3><p>在一张只记录运量的报表里，一根备用管道的成绩是零。给报表再加一栏，问问“坏一根还能送多少”，这根管子就有了业绩。</p></div>
+</section>
+<section class="page inside" id="a4" aria-label="查证室" hidden>
+<div class="kicker"><span>查证室 / 数据与出处</span><span>THE NOTEBOOK · A4</span></div>
+<h2>停产 18 天，就会少 8,117 吨铜吗？</h2>
+<div class="divide archive">
+<article class="prose"><p>英美资源集团披露，洛斯布龙塞斯矿山 2025 年产铜 16.46 万吨，合并了高纯阴极铜和精矿里的含铜量。<a class="ref" href="#s3">3</a> 以去年的日均产量作参照，18 天相当于多少铜？</p>
+<div class="equation">164,600 ÷ 365 × 18 ≈ <strong>8,117</strong> 吨</div>
+<p>算式给出的是按去年平均生产速度折算的规模。它假设今年生产速度相同，每天均匀出铜，而且停产后完全没有补产。没有这些条件，估算值不能直接写成实际减产量。</p>
+<p>还有一个容易忽略的细节。停产延期跨过元旦，只有 3 天落在 2026 年，余下 15 天属于 2027 年。即使沿用这个粗略算法，也不能把全部吨数都算在今年。</p>
+<h3>下一份公告看什么</h3><p>先查新管道能否投运、两项停工措施是否分别解除，再看矿企公布的季度实际产量与全年生产指引。复工日期、产量和发货量要分开记录。</p>
+<details><summary>头版铜价图的统计口径</summary><p>月均价取自 IMF 全球大宗商品价格序列 PCOPPUSDM，由圣路易斯联储 FRED 发布。截取 2021 年 12 月至 2026 年 11 月，按美元/公吨绘图，环比按未取整的月均价计算。币安铜永续以每磅铜报价、USDT 结算。即使统一单位，月均价、永续合约和差价合约也不能视作同一种价格。</p></details></article>
+<aside class="rail"><h3>本期原始资料</h3>
+<ol class="refs">
+<li id="s1"><a href="https://tribunalambiental.cl/tribunal-renovo-hasta-el-15-de-enero-de-2027-la-paralizacion-de-los-bronces/">智利第二环境法院</a><span>12 月 28 日 · 停产期限与管线能力</span></li>
+<li id="s2"><a href="https://www.minmineria.gob.cl/?noticia=ministro-mas-refuerza-presencia-permanente-del-estado-frente-a-emergencia-de-los-bronces-y-exige-a-anglo-american-responder-por-los-danos">智利矿业部</a><span>12 月 28 日 · 应急工作与停工令</span></li>
+<li id="s3"><a href="https://chile.angloamerican.com/es-es/acerca-de-nosotros/nuestras-operaciones-en-chile/los-bronces">英美资源集团智利公司</a><span>矿山概况 · 运矿距离及 2025 年产量</span></li>
+<li id="s4"><a href="https://www.angloamerican.com/media/press-releases/2026/28-12-2026">英美资源集团声明</a><span>12 月 28 日 · 复产条件与救助安排</span></li>
+<li id="s5"><a href="https://www.reuters.com/legal/litigation/chilean-court-orders-extension-shutdown-anglo-americans-copper-mine-2026-12-26/">路透社</a><span>12 月 26 日 · 延长停产与企业回应</span></li>
+<li><a href="https://fred.stlouisfed.org/series/PCOPPUSDM">IMF / FRED · PCOPPUSDM</a><span>© IMF · 全球铜价历史月均值</span></li>
+<li><a href="https://www.tradingview.com/widget-docs/faq/data/">TradingView</a><span>联网图表 · 行情可用性和延迟说明</span></li>
+</ol></aside></div>
+</section>
+</main>
+<div class="tucked" hidden><div class="brief"><img src="pipes.png" alt="留给意外的管道"><div><div class="kicker">铜业观察 / 试刊号</div><h2>一根管道就够用，为什么整座铜矿还得停？</h2><button id="unfold">展开报纸</button></div></div></div>
+<footer><span>铜业观察 · 2026.12.28</span><div class="pagers"><button data-step="-1">上一版</button><span class="page-id">A1 / 4</span><button data-step="1">下一版</button></div><span>2026.12.28</span></footer>
+</div>
+
+</div><div class="sr" role="status" id="alert"></div>
+<script>(()=>{
+'use strict';
+const $=q=>document.querySelector(q), $$=q=>Array.from(document.querySelectorAll(q));
+/*syncArt*/
+const months=[["2021-12",9551.18],["2022-01",9782.3375],["2022-02",9943.175],["2022-03",10230.89391304348],["2022-04",10174.34761904762],["2022-05",9395.027272727273],["2022-06",9067.551818181819],["2022-07",7544.809523809524],["2022-08",7990.812173913043],["2022-09",7746.011363636364],["2022-10",7651.082857142857],["2022-11",8049.861363636364],["2022-12",8371.091363636364],["2023-01",9007.346363636363],["2023-02",8936.587],["2023-03",8856.310869565217],["2023-04",8809.1575],["2023-05",8243.156086956522],["2023-06",8396.517727272727],["2023-07",8476.679047619047],["2023-08",8347.828260869564],["2023-09",8276.71380952381],["2023-10",7941.355909090909],["2023-11",8189.587727272727],["2023-12",8407.900476190476],["2024-01",8351.339565217391],["2024-02",8304.950476190475],["2024-03",8692.819047619048],["2024-04",9445.593636363636],["2024-05",10117.16347826087],["2024-06",9648.167],["2024-07",9385.313043478262],["2024-08",8981.117727272727],["2024-09",9259.128571428571],["2024-10",9533.991304347826],["2024-11",9075.727142857142],["2024-12",8909.907727272726],["2025-01",8976.68043478261],["2025-02",9330.975],["2025-03",9735.823333333334],["2025-04",9172.6959090909],["2025-05",9531.200909090909],["2025-06",9835.068095238095],["2025-07",9770.580434782609],["2025-08",9671.875714285714],["2025-09",9994.773181818182],["2025-10",10739.91826086957],["2025-11",10812.028],["2025-12",11790.96409090909],["2026-01",12986.60681818182],["2026-02",12951.345],["2026-03",12528.70954545455],["2026-04",12890.68772727273],["2026-05",13512.15619047619],["2026-06",13552.04090909091],["2026-07",13542.82086956522],["2026-08",14331.26476190476],["2026-09",14473.05590909091],["2026-10",14507.9736363636],["2026-11",13108.5580952381]]
+;
+const numb=(n,d=0)=>n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const paper=$('#paper'), main=$('main'), pages=$$('.page'), chart=$('#chart'), pad=$('#monthly');
+const normalMotion=()=>!matchMedia('(prefers-reduced-motion: reduce)').matches;
+let current=0, folded=false, market=0, count=36, index=months.length-1, graph, generation=0, embedTimer, turn, folding;
+const terminal=months.length-1;
+function selectPoint(i){
+ if(!graph||!$('#pin')) return;
+ const {x,y,first,bottom}=graph;
+ index=Math.max(first,Math.min(terminal,i));
+ const [date,p]=months[index],previous=months[index-1]?.[1];
+ const stamp=date.slice(0,4)+' 年 '+Number(date.slice(5))+' 月';
+ const change=previous?(p/previous-1)*100:null;
+ $('#mnote').textContent=stamp+' · 历史月均价';
+ $('#price').textContent=numb(p,2);
+ $('#change').textContent=change===null?'序列起点':'较上月 '+(change<0?'−':'+')+numb(Math.abs(change),2)+'%';
+ $('#change').style.color=change<0?'#1c6252':'#a53f1c';
+ $('#pin').setAttribute('transform','translate('+x(index)+' '+y(p)+')');
+ $('#vline').setAttribute('d','M'+x(index)+' 10V'+bottom);
+ pad.setAttribute('aria-valuenow',index-first+1);
+ pad.setAttribute('aria-valuetext',stamp+'，'+numb(p,2)+' 美元每公吨');
+}
+function draw(){
+ const w=pad.clientWidth,h=pad.clientHeight;
+ if(w<20||h<50)return;
+ const first=months.length-count, data=months.slice(first).map(m=>m[1]), L=w<430?49:59,R=w-12,B=h-28,T=14;
+ const step= Math.max(...data)-Math.min(...data)>4200?2000:1000;
+ const high=Math.ceil(Math.max(...data)/step)*step, low=Math.floor(Math.min(...data)/step)*step;
+ const x=i=>L+(R-L)*(i-first)/(count-1),y=v=>T+(B-T)*(high-v)/(high-low);
+ graph={x,y,first,bottom:B,L,R};
+ let svg='<defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b9481e" stop-opacity=".25"/><stop offset="1" stop-color="#cd6d36" stop-opacity=".02"/></linearGradient><pattern id="lines" patternUnits="userSpaceOnUse" width="5" height="5"><path d="M0 5L5 0" stroke="#aa5026" stroke-width=".65" opacity=".24"/></pattern></defs>';
+ for(let p=low;p<=high;p+=step) svg+='<path stroke="#ccc8bf" fill="none" stroke-width=".8" stroke-dasharray="'+(p===low?'0':'2 3')+'" d="M'+L+' '+y(p)+'H'+R+'"/><text x="'+(L-8)+'" y="'+(y(p)+4)+'" fill="#625f59" text-anchor="end">'+numb(p)+'</text>';
+ const labels=w<480?3:5;
+ for(let j=0;j<labels;j++){
+  const i=first+Math.round((count-1)*j/(labels-1));
+  svg+='<text fill="#625f59" y="'+(h-4)+'" text-anchor="'+(j===0?'start':j===labels-1?'end':'middle')+'" x="'+x(i)+'">'+months[i][0].replace('-','.')+'</text>';
+ }
+ const line=data.map((p,i)=>(i?'L':'M')+x(first+i)+' '+y(p)).join(' '),area=line+'V'+B+'H'+L+'Z';
+ svg+='<path d="'+area+'" fill="url(#wash)"/><path d="'+area+'" fill="url(#lines)"/><path fill="none" stroke="#a54421" d="'+line+'" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path id="vline" stroke="#75422d" stroke-dasharray="3 3" opacity=".65"/><g id="pin"><circle r="8" fill="#a54421" opacity=".18"/><circle r="4.5" stroke="#fff" stroke-width="1.6" fill="#9e3516"/></g>';
+ chart.setAttribute('viewBox','0 0 '+w+' '+h);chart.innerHTML=svg;
+ pad.setAttribute('aria-valuemax',count);
+ selectPoint(index);
+}
+function hoverPoint(e){
+ if(!graph)return;
+ const {first,L,R}=graph;
+ selectPoint(first+Math.round((e.clientX-pad.getBoundingClientRect().left-L)*(count-1)/(R-L)));
+}
+pad.onpointermove=e=>{if(e.pointerType==='mouse') hoverPoint(e)};
+pad.onclick=hoverPoint;
+pad.onpointerleave=e=>{if(e.pointerType==='mouse')selectPoint(terminal)};
+pad.onkeydown=e=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){
+ e.stopPropagation();e.preventDefault();
+ selectPoint(e.key==='Home'?0:e.key==='End'?terminal:index+(e.key==='ArrowLeft'?-1:1));
+}};
+$$('[data-n]').forEach(b=>b.onclick=()=>{count=+b.dataset.n;index=terminal;$$('[data-n]').forEach(v=>v.setAttribute('aria-pressed',v===b));draw()});
+new ResizeObserver(()=>draw()).observe(pad);
+const sources=[null,
+ {name:'币安铜永续',ticker:'BINANCE:COPPERUSDT.P',desc:'美元 / 磅 · USDT 结算',url:'https://www.tradingview.com/symbols/COPPERUSDT.P/'},
+ {name:'铜差价合约',ticker:'CAPITALCOM:XCUUSD',desc:'Capital.com · XCUUSD',url:'https://www.tradingview.com/symbols/XCUUSD/'}];
+function clearFeed(){generation++;clearTimeout(embedTimer);$('#embed').replaceChildren()}
+function loadFeed(){
+ clearFeed();
+ if(!market||current!==0||folded)return;
+ const info=sources[market],number=generation,container=$('#embed');
+ $('#contract').innerHTML='<strong>'+info.ticker+'</strong> '+info.desc;
+ const hint=$('#netnote');
+ hint.textContent='正在连接 TradingView…';
+ function fail(){
+   if(number!==generation)return;
+   clearTimeout(embedTimer);generation++;
+   container.innerHTML='<div class="fail"><b>联网行情暂时不可用</b><br>此图需要访问第三方数据服务。<br><a target="_blank" rel="noopener noreferrer" href="'+info.url+'">在 TradingView 查看'+info.name+'</a></div>';
+   hint.textContent='历史月均图仍可离线查阅';
+ }
+ if(!navigator.onLine){fail();return}
+ const wrap=document.createElement('div');
+ wrap.className='tradingview-widget-container';
+ wrap.innerHTML='<div class="tradingview-widget-container__widget" style="height:calc(100% - 32px);width:100%"></div><div class="tradingview-widget-copyright"><a href="'+info.url+'" rel="noopener nofollow noreferrer" target="_blank"><span class="blue-text">'+info.ticker.split(':')[1]+' chart</span></a><span class="trademark"> by TradingView</span></div>';
+ container.append(wrap);
+ const script=document.createElement('script');
+ script.type='text/javascript';script.async=true;
+ script.src='https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js';
+ script.textContent=JSON.stringify({symbols:[[info.name,info.ticker+'|1D']],chartOnly:false,width:'100%',height:'100%',locale:'zh_CN',colorTheme:'light',autosize:true,showVolume:false,showMA:false,hideDateRanges:false,hideMarketStatus:false,hideSymbolLogo:true,scalePosition:'right',scaleMode:'Normal',fontFamily:'Arial, sans-serif',fontSize:'12',noTimeScale:false,valuesTracking:'1',changeMode:'price-and-percent',chartType:'area',lineWidth:2,lineType:0,lineColor:'#ac4920',topColor:'rgba(172,73,32,.24)',bottomColor:'rgba(172,73,32,.01)',isTransparent:true,dateRanges:['1d|1','1m|30','3m|60','12m|1D']});
+ script.onerror=fail;
+ const observer=new MutationObserver(()=>{
+  const f=wrap.querySelector('iframe');if(!f)return;
+  observer.disconnect();
+  f.title=info.name+' · TradingView';f.addEventListener('load',()=>{
+   if(number!==generation)return;
+   clearTimeout(embedTimer);hint.textContent='联网图表 · 以图内时间及延迟标示为准';
+  });
+ });
+ observer.observe(wrap,{childList:true,subtree:true});
+ embedTimer=setTimeout(()=>{observer.disconnect();fail()},13500);
+ wrap.append(script);
+}
+function choose(m){
+ const next=(m+sources.length)%sources.length;
+ market=next;
+ $$('[data-m]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.m===market));
+ $('#seq').textContent=(market+1)+' / '+sources.length;
+ $('#hist').hidden=!!market;$('#live').hidden=!market;
+ if(market===0){clearFeed();index=terminal;draw()}else loadFeed();
+ if(normalMotion())$(market?'#live':'#hist').animate([{opacity:.2,transform:'translateX(5px)'},{opacity:1,transform:'none'}],{duration:200});
+}
+$('#prevM').onclick=()=>choose(market-1);$('#nextM').onclick=()=>choose(market+1);
+$$('[data-m]').forEach(b=>b.onclick=()=>choose(+b.dataset.m));
+$('#retry').onclick=loadFeed;
+function setButtons(){
+ $$('.page-id').forEach(n=>n.textContent='A'+(current+1)+' / '+pages.length);
+ $$('nav [data-p]').forEach(b=>{if(+b.dataset.p===current)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+ $$('[data-step]').forEach(b=>b.disabled=(current+(+b.dataset.step)<0||current+(+b.dataset.step)>=pages.length));
+}
+function flip(oldPage,d){
+ if(!normalMotion())return;
+ const ghost=oldPage.cloneNode(true);
+ ghost.querySelectorAll('script,iframe').forEach(n=>n.remove());
+ ghost.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'));
+ ghost.removeAttribute('id');ghost.setAttribute('inert','');ghost.setAttribute('aria-hidden','true');
+ ghost.style.height=oldPage.offsetHeight+'px';
+ const leaf=document.createElement('div'); leaf.className='leaf'+(d<0?' reverse':'');leaf.inert=true;
+ leaf.appendChild(ghost);main.appendChild(leaf);
+ const sign=d<0?1:-1;
+ turn=leaf.animate([{transform:'perspective(1900px) rotateY(0deg)',opacity:1},{transform:'perspective(1900px) rotateY('+(sign*54)+'deg)',opacity:.93,offset:.63},{transform:'perspective(1900px) rotateY('+(sign*94)+'deg)',opacity:.3}],{duration:455,easing:'cubic-bezier(.45,.06,.32,1)'});
+ turn.onfinish=turn.oncancel=()=>leaf.remove();
+}
+function goto(i,anchor,historyMode=false){
+ if(folding||i<0||i>=pages.length)return;
+ if(folded)fold(false);
+ if(turn)turn.cancel();
+ main.querySelector('.leaf')?.remove();
+ if(current!==i&&!historyMode)flip(pages[current],i-current);
+ current=i;pages.forEach((s,j)=>s.hidden=i!==j);setButtons();
+ if(!historyMode){const hash='#'+(anchor||'a'+(current+1));if(location.hash!==hash)try{history.pushState(null,'',hash)}catch{}}
+ if(i===0){if(market)loadFeed();else draw()}else clearFeed();
+ document.querySelector('.warm')?.classList.remove('warm');
+ if(anchor&&document.getElementById(anchor)){
+   const target=document.getElementById(anchor);target.classList.add('warm');target.scrollIntoView({block:'center'});target.querySelector('a')?.focus({preventScroll:true});
+ }else{
+   window.scrollTo(0,0);if(!historyMode) main.focus({preventScroll:true});
+ }
+ $('#alert').textContent='第 '+(current+1)+' 版，'+pages[current].getAttribute('aria-label');
+}
+function hashNav(){let h=location.hash.slice(1);if(/^s[1-5]$/.test(h))goto(3,h,true);else goto(/^a[1-4]$/.test(h)?+h[1]-1:0,null,true)}
+addEventListener('popstate',hashNav);
+$$('[data-p]').forEach(b=>b.onclick=()=>goto(+b.dataset.p));
+$$('[data-step]').forEach(b=>b.onclick=()=>goto(current+(+b.dataset.step)));
+$$('.ref').forEach(a=>a.onclick=e=>{e.preventDefault();goto(3,a.hash.slice(1))});
+$$('a[href^="https"]').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'});
+function fold(yes){
+ if(folding)return;
+ if(turn)turn.cancel();
+ folded=yes;window.scrollTo(0,0);
+ const finish=()=>{
+  $('#frame').classList.toggle('folded',folded);$('.tucked').hidden=!folded;
+  if(!folded&&current===0){if(!market)draw();else loadFeed()}else clearFeed();
+  $(yes?'#unfold':'#fold').focus({preventScroll:true});
+  if(normalMotion()){
+   const a=paper.animate([{transform:'rotateX('+(yes?22:-18)+'deg)',opacity:.8},{transform:yes?'rotate(-.5deg)':'none',opacity:1}],{duration:235,easing:'ease-out'});
+   paper.style.pointerEvents='none';
+   a.onfinish=a.oncancel=()=>{paper.style.pointerEvents='';folding=false};
+  }else folding=false;
+ };
+ if(normalMotion()){
+  folding=true;
+  paper.style.pointerEvents='none';
+  if(yes){
+   const leaf=document.createElement('div'),height=paper.offsetHeight;
+   leaf.className='hinge';leaf.inert=true;leaf.setAttribute('aria-hidden','true');
+   const back=document.createElement('div');back.className='reverseSheet';
+   back.innerHTML='<strong>铜 业 观 察</strong><span>THE COPPER OBSERVER</span>';
+   const copy=paper.cloneNode(true);copy.querySelectorAll('iframe,script').forEach(n=>n.remove());
+   copy.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'));copy.removeAttribute('id');
+   copy.style.cssText='position:absolute;inset:auto 0 0;box-shadow:none;height:'+height+'px;backface-visibility:hidden;clip-path:inset(50% 0 0);';
+   leaf.append(copy,back);$('#frame').append(leaf);
+   leaf.style.cssText='top:'+height/2+'px;height:'+height/2+'px;';
+   paper.style.clipPath='inset(0 0 49.96%)';
+   const a=leaf.animate([{transform:'rotateX(0deg)'},{transform:'rotateX(178deg)'}],{duration:510,easing:'cubic-bezier(.5,.02,.25,1)'});
+   a.onfinish=a.oncancel=()=>{leaf.remove();paper.style.clipPath='';finish()};
+  }else{
+   const a=paper.animate([{transform:'scale(1)'},{transform:'scale(1.07) rotateX(22deg)'}],{duration:170,easing:'ease-in'});a.onfinish=finish;
+  }
+ }else finish();
+}
+$('#fold').onclick=()=>fold(true);$('#unfold').onclick=()=>fold(false);
+$('#size').onclick=()=>{const v=document.body.classList.toggle('large');$('#size').setAttribute('aria-pressed',v);draw()};
+addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.target.closest('input,textarea,select,#monthly'))return;
+ if(e.key==='Escape'&&folded){fold(false);return}
+ if(folded||!['ArrowLeft','ArrowRight'].includes(e.key))return;
+ e.preventDefault();let d=e.key==='ArrowRight'?1:-1;
+ if(e.target.closest('#markets'))choose(market+d);else goto(current+d);
+});
+let swipe=null;
+let dragStart;
+pad.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')dragStart=e.clientX});
+addEventListener('pointerup',e=>{
+ if(dragStart!==undefined&&e.pointerType==='mouse'&&Math.abs(e.clientX-dragStart)>80&&current===0&&!folded)choose(market+(dragStart>e.clientX?1:-1));
+ dragStart=undefined;
+});
+main.addEventListener('touchstart',e=>{
+ swipe=null;if(e.touches.length!==1||e.target.closest('input,summary,.lab,#embed'))return;
+ const finger=e.touches[0];swipe={x:finger.clientX,y:finger.clientY,graph:!!e.target.closest('#markets')};
+},{passive:true});
+main.addEventListener('touchcancel',()=>swipe=null,{passive:true});
+main.addEventListener('touchend',e=>{
+ if(!swipe)return;
+ const s=swipe;swipe=null;
+ const dx=e.changedTouches[0].clientX-s.x,dy=e.changedTouches[0].clientY-s.y;
+ if(Math.abs(dx)<48||Math.abs(dy)*1.55>Math.abs(dx))return;
+ const d=dx>0?-1:1;if(s.graph)choose(market+d);else goto(current+d);
+},{passive:true});
+const flow=$('#flow'),pipes=$$('#pipes button');
+function calc(){
+ let v=+flow.value,capacity=0,rem=v;
+ $('#qty').textContent=numb(v)+' 升/秒';
+ const caps=pipes.map(p=>p.getAttribute('aria-pressed')==='true'?+p.dataset.q:0);
+ pipes.forEach((p,j)=>{
+  const c=caps[j], amount=Math.min(c,rem);capacity+=c;rem-=amount;
+  p.querySelector('i').style.width=(amount/(+p.dataset.q)*100)+'%';
+  p.querySelector('em').textContent=c?'可用':'停用';
+  p.setAttribute('aria-label',p.querySelector('strong').textContent+'，分配流量 '+amount+' 升每秒，点击'+(c?'停用':'启用'));
+ });
+ $('#result').textContent='总能力 '+numb(capacity)+' 升/秒 '+(rem?'缺口 '+numb(rem)+' 升/秒':'余量 '+numb(capacity-v)+' 升/秒');
+ $('#result').style.color=rem?'var(--rust)':'#215953';
+ $('#tail').textContent= !v?'没有来水，管线可待命。':rem?'按这个流量持续一小时，将有 '+numb(rem*3.6,1)+' 立方米的水需要另找去处。':!caps[0]||!caps[1]?'单管暂时够用。仅剩的管线再出故障，就没有备用通道了。':v<=Math.min(...caps)?'按甲管优先分配。任意一根单独停用，另一根都能接手全部流量。':v<=Math.max(...caps)?'眼下能输完。试着停掉乙管，看看甲管能不能独自接手。':'两根管子必须同时工作。任意一根停用，都会出现缺口。';
+}
+flow.oninput=calc;pipes.forEach(b=>b.onclick=()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');calc()});
+function setFlow(v){flow.value=v;pipes.forEach(p=>p.setAttribute('aria-pressed','true'));calc()}
+$('#reset').onclick=()=>setFlow(637);$('#heavy').onclick=()=>setFlow(1000);
+calc();hashNav();
+})();
+</script>
+</body></html>
